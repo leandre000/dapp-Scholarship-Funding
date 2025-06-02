@@ -8,7 +8,7 @@
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "http-server ./client -p 3005"
+    "start": "node init && http-server ./client -p 3005"
   },
   "keywords": [],
   "author": "",
